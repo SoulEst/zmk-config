@@ -2,7 +2,7 @@ on:
   push:
     branches: [ "totem-dongle" ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ "totem-dongle" ]
   workflow_dispatch:
 
 jobs:
